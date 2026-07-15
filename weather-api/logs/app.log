@@ -1,0 +1,190 @@
+2026-07-13 11:51:39,120 | INFO | Global Weather API started successfully.
+2026-07-13 11:51:39,836 | INFO | Global Weather API started successfully.
+2026-07-13 11:52:12,341 | INFO | Global Weather API started successfully.
+2026-07-13 11:52:12,967 | INFO | Global Weather API started successfully.
+2026-07-13 11:52:47,786 | INFO | Request ID: 582e9988-21e1-462f-83f8-a2975275905c | Method: GET | URL: /docs | Client IP: 127.0.0.1 | Status: 200 | Response Time: 0.003s
+2026-07-13 11:52:48,039 | INFO | Request ID: 5dda0eff-d476-4c27-943d-c7196146c51f | Method: GET | URL: /openapi.json | Client IP: 127.0.0.1 | Status: 200 | Response Time: 0.0117s
+2026-07-13 11:53:20,831 | INFO | Latest weather requested for city: Vadodara
+2026-07-13 11:53:23,547 | INFO | Request ID: 457bec77-4c19-47ea-aa95-bd13bf39e495 | Method: GET | URL: /weather/latest | Client IP: 127.0.0.1 | Status: 200 | Response Time: 2.7209s
+2026-07-13 11:54:15,575 | INFO | Historical weather requested | City: Udaipur | Date: 2026-07-11
+2026-07-13 11:54:20,345 | INFO | Request ID: 7aaec6af-2bbf-42ce-ab66-230175b228c5 | Method: GET | URL: /weather/history | Client IP: 127.0.0.1 | Status: 200 | Response Time: 4.7709s
+2026-07-13 12:15:25,707 | INFO | Global Weather API started successfully.
+2026-07-13 12:15:26,352 | INFO | Global Weather API started successfully.
+2026-07-13 12:15:54,793 | INFO | Request ID: 4f996173-9165-4eca-b5ad-0b56c2a20145 | Incoming Request
+2026-07-13 12:15:54,794 | INFO | Request ID: 4f996173-9165-4eca-b5ad-0b56c2a20145 | Authentication Started
+2026-07-13 12:15:54,794 | INFO | Request ID: 4f996173-9165-4eca-b5ad-0b56c2a20145 | Authentication Skipped
+2026-07-13 12:15:54,795 | INFO | Request ID: 4f996173-9165-4eca-b5ad-0b56c2a20145 | Passing request to Business Logic
+2026-07-13 12:15:54,798 | INFO | Request ID: 4f996173-9165-4eca-b5ad-0b56c2a20145 | Method: GET | URL: /docs | Client IP: 127.0.0.1 | Status: 200 | Response Time: 0.0041s
+2026-07-13 12:15:54,798 | INFO | Request ID: 4f996173-9165-4eca-b5ad-0b56c2a20145 | Response Sent
+2026-07-13 12:15:54,799 | INFO | Request ID: 4f996173-9165-4eca-b5ad-0b56c2a20145 | Log Completed
+2026-07-13 12:15:54,971 | INFO | Request ID: 120f3731-6af6-485f-936d-5b572c5dacb8 | Incoming Request
+2026-07-13 12:15:54,972 | INFO | Request ID: 120f3731-6af6-485f-936d-5b572c5dacb8 | Authentication Started
+2026-07-13 12:15:54,972 | INFO | Request ID: 120f3731-6af6-485f-936d-5b572c5dacb8 | Authentication Skipped
+2026-07-13 12:15:54,973 | INFO | Request ID: 120f3731-6af6-485f-936d-5b572c5dacb8 | Passing request to Business Logic
+2026-07-13 12:15:54,982 | INFO | Request ID: 120f3731-6af6-485f-936d-5b572c5dacb8 | Method: GET | URL: /openapi.json | Client IP: 127.0.0.1 | Status: 200 | Response Time: 0.0115s
+2026-07-13 12:15:54,983 | INFO | Request ID: 120f3731-6af6-485f-936d-5b572c5dacb8 | Response Sent
+2026-07-13 12:15:54,983 | INFO | Request ID: 120f3731-6af6-485f-936d-5b572c5dacb8 | Log Completed
+2026-07-13 12:16:46,398 | INFO | Request ID: 425faa62-77c9-418d-a5a1-a23a9a0321a6 | Incoming Request
+2026-07-13 12:16:46,398 | INFO | Request ID: 425faa62-77c9-418d-a5a1-a23a9a0321a6 | Authentication Started
+2026-07-13 12:16:46,398 | INFO | Request ID: 425faa62-77c9-418d-a5a1-a23a9a0321a6 | Authentication Skipped
+2026-07-13 12:16:46,398 | INFO | Request ID: 425faa62-77c9-418d-a5a1-a23a9a0321a6 | Passing request to Business Logic
+2026-07-13 12:16:46,402 | INFO | Latest weather requested for city: Jaipur
+2026-07-13 12:16:46,420 | INFO | Business Logic Started
+2026-07-13 12:16:46,420 | INFO | Calling Geocoding API
+2026-07-13 12:16:47,679 | INFO | Calling Weather API
+2026-07-13 12:16:48,937 | INFO | Database Step Skipped (No database used)
+2026-07-13 12:16:48,937 | INFO | Business Logic Completed
+2026-07-13 12:16:48,954 | INFO | Request ID: 425faa62-77c9-418d-a5a1-a23a9a0321a6 | Method: GET | URL: /weather/latest | Client IP: 127.0.0.1 | Status: 200 | Response Time: 2.5559s
+2026-07-13 12:16:48,954 | INFO | Request ID: 425faa62-77c9-418d-a5a1-a23a9a0321a6 | Response Sent
+2026-07-13 12:16:48,963 | INFO | Request ID: 425faa62-77c9-418d-a5a1-a23a9a0321a6 | Log Completed
+2026-07-13 12:17:25,919 | INFO | Request ID: 5e709219-8db9-4cfa-993d-21263172f8d2 | Incoming Request
+2026-07-13 12:17:25,919 | INFO | Request ID: 5e709219-8db9-4cfa-993d-21263172f8d2 | Authentication Started
+2026-07-13 12:17:25,919 | INFO | Request ID: 5e709219-8db9-4cfa-993d-21263172f8d2 | Authentication Skipped
+2026-07-13 12:17:25,919 | INFO | Request ID: 5e709219-8db9-4cfa-993d-21263172f8d2 | Passing request to Business Logic
+2026-07-13 12:17:25,936 | INFO | Historical weather requested | City: Vadodara | Date: 2026-07-10
+2026-07-13 12:17:25,936 | INFO | Business Logic Started
+2026-07-13 12:17:25,936 | INFO | Calling Geocoding API
+2026-07-13 12:17:27,286 | INFO | Calling Weather Archive API
+2026-07-13 12:17:28,551 | INFO | Business Logic Completed
+2026-07-13 12:17:28,551 | INFO | Request ID: 5e709219-8db9-4cfa-993d-21263172f8d2 | Method: GET | URL: /weather/history | Client IP: 127.0.0.1 | Status: 200 | Response Time: 2.6329s
+2026-07-13 12:17:28,551 | INFO | Request ID: 5e709219-8db9-4cfa-993d-21263172f8d2 | Response Sent
+2026-07-13 12:17:28,551 | INFO | Request ID: 5e709219-8db9-4cfa-993d-21263172f8d2 | Log Completed
+2026-07-13 12:23:07,422 | INFO | Global Weather API started successfully.
+2026-07-13 12:23:08,823 | INFO | Global Weather API started successfully.
+2026-07-13 12:23:29,395 | INFO | Request ID: 8337c4a0-dc8e-441c-92f8-11430495837d | Incoming Request
+2026-07-13 12:23:29,395 | INFO | Request ID: 8337c4a0-dc8e-441c-92f8-11430495837d | Authentication Started
+2026-07-13 12:23:29,395 | INFO | Request ID: 8337c4a0-dc8e-441c-92f8-11430495837d | Authentication Skipped
+2026-07-13 12:23:29,395 | INFO | Request ID: 8337c4a0-dc8e-441c-92f8-11430495837d | Passing request to Business Logic
+2026-07-13 12:23:29,412 | INFO | Request ID: 8337c4a0-dc8e-441c-92f8-11430495837d | Method: GET | URL: /docs | Client IP: 127.0.0.1 | Status: 200 | Response Time: 0.0175s
+2026-07-13 12:23:29,412 | INFO | Request ID: 8337c4a0-dc8e-441c-92f8-11430495837d | Response Sent
+2026-07-13 12:23:29,418 | INFO | Request ID: 8337c4a0-dc8e-441c-92f8-11430495837d | Log Completed
+2026-07-13 12:23:29,717 | INFO | Request ID: 90dfcc9b-1b71-44fd-bbab-b95dfd951977 | Incoming Request
+2026-07-13 12:23:29,717 | INFO | Request ID: 90dfcc9b-1b71-44fd-bbab-b95dfd951977 | Authentication Started
+2026-07-13 12:23:29,717 | INFO | Request ID: 90dfcc9b-1b71-44fd-bbab-b95dfd951977 | Authentication Skipped
+2026-07-13 12:23:29,717 | INFO | Request ID: 90dfcc9b-1b71-44fd-bbab-b95dfd951977 | Passing request to Business Logic
+2026-07-13 12:23:29,734 | INFO | Request ID: 90dfcc9b-1b71-44fd-bbab-b95dfd951977 | Method: GET | URL: /openapi.json | Client IP: 127.0.0.1 | Status: 200 | Response Time: 0.0178s
+2026-07-13 12:23:29,736 | INFO | Request ID: 90dfcc9b-1b71-44fd-bbab-b95dfd951977 | Response Sent
+2026-07-13 12:23:29,736 | INFO | Request ID: 90dfcc9b-1b71-44fd-bbab-b95dfd951977 | Log Completed
+2026-07-13 12:23:42,600 | INFO | Request ID: 7ee98ba8-20f7-45ca-a3b9-06feed6ac36f | Incoming Request
+2026-07-13 12:23:42,601 | INFO | Request ID: 7ee98ba8-20f7-45ca-a3b9-06feed6ac36f | Authentication Started
+2026-07-13 12:23:42,603 | INFO | Request ID: 7ee98ba8-20f7-45ca-a3b9-06feed6ac36f | Authentication Skipped
+2026-07-13 12:23:42,604 | INFO | Request ID: 7ee98ba8-20f7-45ca-a3b9-06feed6ac36f | Passing request to Business Logic
+2026-07-13 12:23:42,613 | INFO | Latest weather requested for city: Jodhpur
+2026-07-13 12:23:42,617 | INFO | Business Logic Started
+2026-07-13 12:23:42,617 | INFO | Calling Geocoding API
+2026-07-13 12:23:44,022 | INFO | Calling Weather API
+2026-07-13 12:23:45,441 | INFO | Database Step Skipped (No database used)
+2026-07-13 12:23:45,441 | INFO | Business Logic Completed
+2026-07-13 12:23:45,456 | INFO | Request ID: 7ee98ba8-20f7-45ca-a3b9-06feed6ac36f | Method: GET | URL: /weather/latest | Client IP: 127.0.0.1 | Status: 200 | Response Time: 2.8557s
+2026-07-13 12:23:45,458 | INFO | Request ID: 7ee98ba8-20f7-45ca-a3b9-06feed6ac36f | Response Sent
+2026-07-13 12:23:45,458 | INFO | Request ID: 7ee98ba8-20f7-45ca-a3b9-06feed6ac36f | Log Completed
+2026-07-13 12:24:17,885 | INFO | Request ID: c8cae548-1823-426b-8e45-0d2ff3722a25 | Incoming Request
+2026-07-13 12:24:17,885 | INFO | Request ID: c8cae548-1823-426b-8e45-0d2ff3722a25 | Authentication Started
+2026-07-13 12:24:17,885 | INFO | Request ID: c8cae548-1823-426b-8e45-0d2ff3722a25 | Authentication Skipped
+2026-07-13 12:24:17,890 | INFO | Request ID: c8cae548-1823-426b-8e45-0d2ff3722a25 | Passing request to Business Logic
+2026-07-13 12:24:17,892 | INFO | Historical weather requested | City: london | Date: 2026-07-07
+2026-07-13 12:24:17,898 | INFO | Business Logic Started
+2026-07-13 12:24:17,898 | INFO | Calling Geocoding API
+2026-07-13 12:24:20,476 | INFO | Calling Weather Archive API
+2026-07-13 12:24:22,216 | INFO | Database Step Skipped (No database used)
+2026-07-13 12:24:22,216 | INFO | Business Logic Completed
+2026-07-13 12:24:22,221 | INFO | Request ID: c8cae548-1823-426b-8e45-0d2ff3722a25 | Method: GET | URL: /weather/history | Client IP: 127.0.0.1 | Status: 200 | Response Time: 4.3362s
+2026-07-13 12:24:22,229 | INFO | Request ID: c8cae548-1823-426b-8e45-0d2ff3722a25 | Response Sent
+2026-07-13 12:24:22,229 | INFO | Request ID: c8cae548-1823-426b-8e45-0d2ff3722a25 | Log Completed
+2026-07-13 12:39:17,906 | INFO | Global Weather API started successfully.
+2026-07-13 12:39:19,165 | INFO | Global Weather API started successfully.
+2026-07-13 12:39:56,701 | INFO | Request ID: 323ca2ba-7167-415d-8be0-2c6374c39365 | Incoming Request
+2026-07-13 12:39:56,701 | INFO | Request ID: 323ca2ba-7167-415d-8be0-2c6374c39365 | Authentication Started
+2026-07-13 12:39:56,702 | INFO | Request ID: 323ca2ba-7167-415d-8be0-2c6374c39365 | Authentication Skipped
+2026-07-13 12:39:56,704 | INFO | Request ID: 323ca2ba-7167-415d-8be0-2c6374c39365 | Passing request to Business Logic
+2026-07-13 12:39:56,706 | INFO | Request ID: 323ca2ba-7167-415d-8be0-2c6374c39365 | Method: GET | URL: /docs | Client IP: 127.0.0.1 | Status: 200 | Response Time: 0.0052s
+2026-07-13 12:39:56,706 | INFO | Request ID: 323ca2ba-7167-415d-8be0-2c6374c39365 | Response Sent
+2026-07-13 12:39:56,708 | INFO | Request ID: 323ca2ba-7167-415d-8be0-2c6374c39365 | Log Completed
+2026-07-13 12:39:56,854 | INFO | Request ID: 3d3f0378-bb43-4318-9ee7-c257145bacaa | Incoming Request
+2026-07-13 12:39:56,854 | INFO | Request ID: 3d3f0378-bb43-4318-9ee7-c257145bacaa | Authentication Started
+2026-07-13 12:39:56,854 | INFO | Request ID: 3d3f0378-bb43-4318-9ee7-c257145bacaa | Authentication Skipped
+2026-07-13 12:39:56,854 | INFO | Request ID: 3d3f0378-bb43-4318-9ee7-c257145bacaa | Passing request to Business Logic
+2026-07-13 12:39:56,860 | INFO | Request ID: 3d3f0378-bb43-4318-9ee7-c257145bacaa | Method: GET | URL: /openapi.json | Client IP: 127.0.0.1 | Status: 200 | Response Time: 0.0068s
+2026-07-13 12:39:56,862 | INFO | Request ID: 3d3f0378-bb43-4318-9ee7-c257145bacaa | Response Sent
+2026-07-13 12:39:56,862 | INFO | Request ID: 3d3f0378-bb43-4318-9ee7-c257145bacaa | Log Completed
+2026-07-13 12:40:06,543 | INFO | Request ID: d6ed15de-1cc1-495d-92a6-44cf42e41ed4 | Incoming Request
+2026-07-13 12:40:06,544 | INFO | Request ID: d6ed15de-1cc1-495d-92a6-44cf42e41ed4 | Authentication Started
+2026-07-13 12:40:06,545 | INFO | Request ID: d6ed15de-1cc1-495d-92a6-44cf42e41ed4 | Authentication Skipped
+2026-07-13 12:40:06,545 | INFO | Request ID: d6ed15de-1cc1-495d-92a6-44cf42e41ed4 | Passing request to Business Logic
+2026-07-13 12:40:06,545 | INFO | Latest weather requested for city: mumbai
+2026-07-13 12:40:06,560 | INFO | Business Logic Started
+2026-07-13 12:40:06,560 | INFO | Calling Geocoding API
+2026-07-13 12:40:08,843 | INFO | Calling Weather API
+2026-07-13 12:40:10,230 | INFO | Database Step Skipped (No database used)
+2026-07-13 12:40:10,233 | INFO | Business Logic Completed
+2026-07-13 12:40:10,233 | INFO | Request ID: d6ed15de-1cc1-495d-92a6-44cf42e41ed4 | Method: GET | URL: /weather/latest | Client IP: 127.0.0.1 | Status: 200 | Response Time: 3.6898s
+2026-07-13 12:40:10,233 | INFO | Request ID: d6ed15de-1cc1-495d-92a6-44cf42e41ed4 | Response Sent
+2026-07-13 12:40:10,243 | INFO | Request ID: d6ed15de-1cc1-495d-92a6-44cf42e41ed4 | Log Completed
+2026-07-13 12:40:19,729 | INFO | Request ID: 30a6b737-11b7-425d-bf82-e9e5cfa8a6ce | Incoming Request
+2026-07-13 12:40:19,731 | INFO | Request ID: 30a6b737-11b7-425d-bf82-e9e5cfa8a6ce | Authentication Started
+2026-07-13 12:40:19,731 | INFO | Request ID: 30a6b737-11b7-425d-bf82-e9e5cfa8a6ce | Authentication Skipped
+2026-07-13 12:40:19,731 | INFO | Request ID: 30a6b737-11b7-425d-bf82-e9e5cfa8a6ce | Passing request to Business Logic
+2026-07-13 12:40:19,734 | INFO | Latest weather requested for city: mumbai
+2026-07-13 12:40:19,734 | INFO | Business Logic Started
+2026-07-13 12:40:19,736 | INFO | Calling Geocoding API
+2026-07-13 12:40:21,682 | INFO | Calling Weather API
+2026-07-13 12:40:24,138 | INFO | Database Step Skipped (No database used)
+2026-07-13 12:40:24,138 | INFO | Business Logic Completed
+2026-07-13 12:40:24,156 | INFO | Request ID: 30a6b737-11b7-425d-bf82-e9e5cfa8a6ce | Method: GET | URL: /weather/latest | Client IP: 127.0.0.1 | Status: 200 | Response Time: 4.4268s
+2026-07-13 12:40:24,156 | INFO | Request ID: 30a6b737-11b7-425d-bf82-e9e5cfa8a6ce | Response Sent
+2026-07-13 12:40:24,156 | INFO | Request ID: 30a6b737-11b7-425d-bf82-e9e5cfa8a6ce | Log Completed
+2026-07-13 12:40:47,163 | INFO | Request ID: 46c16b16-136a-4d87-8cec-f1935ac6c3d0 | Incoming Request
+2026-07-13 12:40:47,172 | INFO | Request ID: 46c16b16-136a-4d87-8cec-f1935ac6c3d0 | Authentication Started
+2026-07-13 12:40:47,175 | INFO | Request ID: 46c16b16-136a-4d87-8cec-f1935ac6c3d0 | Authentication Skipped
+2026-07-13 12:40:47,177 | INFO | Request ID: 46c16b16-136a-4d87-8cec-f1935ac6c3d0 | Passing request to Business Logic
+2026-07-13 12:40:47,180 | INFO | Historical weather requested | City: delhi | Date: 2026-07-05
+2026-07-13 12:40:47,180 | INFO | Business Logic Started
+2026-07-13 12:40:47,180 | INFO | Calling Geocoding API
+2026-07-13 12:40:48,412 | INFO | Calling Weather Archive API
+2026-07-13 12:40:49,843 | INFO | Database Step Skipped (No database used)
+2026-07-13 12:40:49,843 | INFO | Business Logic Completed
+2026-07-13 12:40:49,859 | INFO | Request ID: 46c16b16-136a-4d87-8cec-f1935ac6c3d0 | Method: GET | URL: /weather/history | Client IP: 127.0.0.1 | Status: 200 | Response Time: 2.6957s
+2026-07-13 12:40:49,859 | INFO | Request ID: 46c16b16-136a-4d87-8cec-f1935ac6c3d0 | Response Sent
+2026-07-13 12:40:49,861 | INFO | Request ID: 46c16b16-136a-4d87-8cec-f1935ac6c3d0 | Log Completed
+2026-07-13 16:20:47,681 | INFO | Global Weather API started successfully.
+2026-07-13 16:20:48,947 | INFO | Global Weather API started successfully.
+2026-07-13 16:21:06,301 | INFO | Request ID: bccfec21-22e2-46e7-b506-048cb4146707 | Incoming Request
+2026-07-13 16:21:06,303 | INFO | Request ID: bccfec21-22e2-46e7-b506-048cb4146707 | Authentication Started
+2026-07-13 16:21:06,304 | INFO | Request ID: bccfec21-22e2-46e7-b506-048cb4146707 | Authentication Skipped
+2026-07-13 16:21:06,305 | INFO | Request ID: bccfec21-22e2-46e7-b506-048cb4146707 | Passing request to Business Logic
+2026-07-13 16:21:06,306 | INFO | Request ID: bccfec21-22e2-46e7-b506-048cb4146707 | Method: GET | URL: /docs | Client IP: 127.0.0.1 | Status: 200 | Response Time: 0.0047s
+2026-07-13 16:21:06,306 | INFO | Request ID: bccfec21-22e2-46e7-b506-048cb4146707 | Response Sent
+2026-07-13 16:21:06,306 | INFO | Request ID: bccfec21-22e2-46e7-b506-048cb4146707 | Log Completed
+2026-07-13 16:21:06,452 | INFO | Request ID: 26ddef8b-fc25-4124-a938-2c734b0440d4 | Incoming Request
+2026-07-13 16:21:06,452 | INFO | Request ID: 26ddef8b-fc25-4124-a938-2c734b0440d4 | Authentication Started
+2026-07-13 16:21:06,454 | INFO | Request ID: 26ddef8b-fc25-4124-a938-2c734b0440d4 | Authentication Skipped
+2026-07-13 16:21:06,454 | INFO | Request ID: 26ddef8b-fc25-4124-a938-2c734b0440d4 | Passing request to Business Logic
+2026-07-13 16:21:06,461 | INFO | Request ID: 26ddef8b-fc25-4124-a938-2c734b0440d4 | Method: GET | URL: /openapi.json | Client IP: 127.0.0.1 | Status: 200 | Response Time: 0.0096s
+2026-07-13 16:21:06,463 | INFO | Request ID: 26ddef8b-fc25-4124-a938-2c734b0440d4 | Response Sent
+2026-07-13 16:21:06,464 | INFO | Request ID: 26ddef8b-fc25-4124-a938-2c734b0440d4 | Log Completed
+2026-07-13 16:21:15,631 | INFO | Request ID: d939c239-4203-424b-a4a1-c1de45db5e2f | Incoming Request
+2026-07-13 16:21:15,632 | INFO | Request ID: d939c239-4203-424b-a4a1-c1de45db5e2f | Authentication Started
+2026-07-13 16:21:15,632 | INFO | Request ID: d939c239-4203-424b-a4a1-c1de45db5e2f | Authentication Skipped
+2026-07-13 16:21:15,637 | INFO | Request ID: d939c239-4203-424b-a4a1-c1de45db5e2f | Passing request to Business Logic
+2026-07-13 16:21:15,647 | INFO | Latest weather requested for city: udaipur
+2026-07-13 16:21:15,649 | INFO | Business Logic Started
+2026-07-13 16:21:15,649 | INFO | Calling Geocoding API
+2026-07-13 16:21:17,152 | INFO | Calling Weather API
+2026-07-13 16:21:18,597 | INFO | Database Step Skipped (No database used)
+2026-07-13 16:21:18,597 | INFO | Business Logic Completed
+2026-07-13 16:21:18,597 | INFO | Request ID: d939c239-4203-424b-a4a1-c1de45db5e2f | Method: GET | URL: /weather/latest | Client IP: 127.0.0.1 | Status: 200 | Response Time: 2.9659s
+2026-07-13 16:21:18,597 | INFO | Request ID: d939c239-4203-424b-a4a1-c1de45db5e2f | Response Sent
+2026-07-13 16:21:18,597 | INFO | Request ID: d939c239-4203-424b-a4a1-c1de45db5e2f | Log Completed
+2026-07-13 16:21:44,827 | INFO | Request ID: 93464b68-4ce6-4ff1-9ea9-c389a218ed19 | Incoming Request
+2026-07-13 16:21:44,828 | INFO | Request ID: 93464b68-4ce6-4ff1-9ea9-c389a218ed19 | Authentication Started
+2026-07-13 16:21:44,828 | INFO | Request ID: 93464b68-4ce6-4ff1-9ea9-c389a218ed19 | Authentication Skipped
+2026-07-13 16:21:44,832 | INFO | Request ID: 93464b68-4ce6-4ff1-9ea9-c389a218ed19 | Passing request to Business Logic
+2026-07-13 16:21:44,840 | INFO | Historical weather requested | City: vadodara | Date: 2026-07-02
+2026-07-13 16:21:44,840 | INFO | Business Logic Started
+2026-07-13 16:21:44,840 | INFO | Calling Geocoding API
+2026-07-13 16:21:46,560 | INFO | Calling Weather Archive API
+2026-07-13 16:21:48,000 | INFO | Database Step Skipped (No database used)
+2026-07-13 16:21:48,000 | INFO | Business Logic Completed
+2026-07-13 16:21:48,004 | INFO | Request ID: 93464b68-4ce6-4ff1-9ea9-c389a218ed19 | Method: GET | URL: /weather/history | Client IP: 127.0.0.1 | Status: 200 | Response Time: 3.1779s
+2026-07-13 16:21:48,004 | INFO | Request ID: 93464b68-4ce6-4ff1-9ea9-c389a218ed19 | Response Sent
+2026-07-13 16:21:48,010 | INFO | Request ID: 93464b68-4ce6-4ff1-9ea9-c389a218ed19 | Log Completed
