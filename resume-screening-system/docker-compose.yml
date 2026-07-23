@@ -1,0 +1,31 @@
+services:
+  resume-screening-api:
+    build: .
+    container_name: resume-screening-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./uploads:/app/uploads
+      - ./chroma_db:/app/chroma_db
+      - ./logs:/app/logs
+      - ./resume_screening.db:/app/resume_screening.db
+    restart: unless-stopped
+
+  resume-screening-ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.ui
+    container_name: resume-screening-ui
+    ports:
+      - "8501:8501"
+    environment:
+      # Inside the Docker network, containers reach each other by service
+      # name, not "localhost" — this points the UI at the API container.
+      - API_BASE_URL=http://resume-screening-api:8000
+    depends_on:
+      - resume-screening-api
+    restart: unless-stopped

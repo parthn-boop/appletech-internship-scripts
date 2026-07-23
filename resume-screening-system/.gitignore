@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+resume_screening.db
+uploads/*
+!uploads/.gitkeep
+chroma_db/
+logs/
+.pytest_cache/
+*.egg-info/

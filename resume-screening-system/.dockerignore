@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.git/
+.gitignore
+venv/
+.venv/
+env/
+*.egg-info/
+
+# Local dev artifacts that shouldn't be baked into the image
+.env
+resume_screening.db
+chroma_db/
+logs/
+uploads/*
+!uploads/.gitkeep
+
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
